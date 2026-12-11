@@ -14,15 +14,15 @@ import {
 } from '@/components/ui/sheet';
 
 const navLinks = [
-  { href: '#presentation', label: 'Présentation' },
-  { href: '#offers', label: 'Services' },
-  { href: '#demo', label: 'Fonctionnement' },
+  { href: '/#presentation', label: 'Présentation' },
+  { href: '/#offers', label: 'Services' },
+  { href: '/#demo', label: 'Fonctionnement' },
   {
     href: 'https://portfolio.gincoder.online/fr',
     label: 'Portfolio',
     external: true,
   },
-  { href: '#contact', label: 'Contact' },
+  { href: '/prix-site-vitrine-haiti', label: 'Prix' }, { href: '/#contact', label: 'Contact' },
 ];
 
 export function Header() {
@@ -59,7 +59,7 @@ export function Header() {
 
         <div className="ml-auto flex items-center gap-4">
           <Button asChild className="hidden sm:flex">
-            <Link href="#cta">Commander</Link>
+            <Link href="/#cta">Commander</Link>
           </Button>
 
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
@@ -108,7 +108,7 @@ export function Header() {
                   ))}
                 </div>
                 <Button asChild className="mt-8 w-full">
-                  <Link href="#cta" onClick={() => setIsOpen(false)}>
+                  <Link href="/#cta" onClick={() => setIsOpen(false)}>
                     Commander
                   </Link>
                 </Button>
