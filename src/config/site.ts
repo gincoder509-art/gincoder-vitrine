@@ -1,6 +1,6 @@
 export type SiteConfig = typeof siteConfig;
 
-const FQDN = 'https://gincoder-vitrine.netlify.app';
+const FQDN = 'https://gincoder.online';
 
 export const siteConfig = {
   name: 'Gincoder Multi-Service',
@@ -11,7 +11,7 @@ export const siteConfig = {
   links: {
     twitter: 'https://twitter.com/gincoder',
     github: 'https://github.com/gincoder509-art/gincoder-vitrine',
-    portfolio: 'https://portfolio.gincoder.online',
+    portfolio: 'https://ecf-worspace.github.io/vitrines/',
   },
   keywords: [
     'Création de site web Haïti',

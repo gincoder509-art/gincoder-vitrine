@@ -18,7 +18,7 @@ const navLinks = [
   { href: '#offers', label: 'Services' },
   { href: '#demo', label: 'Fonctionnement' },
   {
-    href: 'https://portfolio.gincoder.online',
+    href: 'https://ecf-worspace.github.io/vitrines/',
     label: 'Portfolio',
     external: true,
   },

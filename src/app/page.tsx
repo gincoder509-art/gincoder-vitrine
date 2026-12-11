@@ -115,7 +115,7 @@ const faqItems = [
 ];
 
 const whatsappLink =
-  "https://wa.me/50933377934?text=Bonjour%2C%20je%20suis%20intéressé%20par%20votre%20service%20de%20site%20web%20%2B%20QR%20code.%20J%27aimerais%20avoir%20plus%20d%27informations.";
+  "https://wa.me/50944539500?text=Bonjour%2C%20je%20suis%20intéressé%20par%20votre%20service%20de%20site%20web%20%2B%20QR%20code.%20J%27aimerais%20avoir%20plus%20d%27informations.";
 const qrCodeUrl = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(
   whatsappLink
 )}`;
@@ -165,7 +165,7 @@ const contactInfo = [
     content: (
       <Button asChild variant="outline" className="w-full">
         <a
-          href="https://portfolio.gincoder.online"
+          href="https://ecf-worspace.github.io/vitrines/"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -375,7 +375,7 @@ export default function Home() {
           <div className="mt-16 text-center">
             <Button asChild size="lg">
               <Link
-                href="https://portfolio.gincoder.online/services"
+                href="https://ecf-worspace.github.io/vitrines/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
