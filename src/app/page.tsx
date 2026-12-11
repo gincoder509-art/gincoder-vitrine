@@ -237,7 +237,7 @@ export default function Home() {
             name: 'Haïti',
           },
           description:
-            'Service complet de création de sites web vitrines professionnels et de QR codes dynamiques pour les entreprises et entrepreneurs en Haïti. Nous nous concentrons sur le SEO local, la performance et un design qui convertit.',
+            'Service complet de création de sites web vitrines professionnels et de QR codes personnalisés pour les entreprises et entrepreneurs en Haïti. Nous nous concentrons sur le SEO local, la performance et un design qui convertit.',
         }}
       />
       <JsonLd<FAQPage>
@@ -319,7 +319,7 @@ export default function Home() {
                 </strong>
                 , optimisé pour le référencement local (SEO), et d'un{' '}
                 <strong className="font-semibold text-foreground">
-                  QR code dynamique et personnalisé
+                  QR code personnalisé
                 </strong>
                 . Cet écosystème transforme chaque interaction client en une
                 opportunité de conversion. Nous ne vous livrons pas un simple
