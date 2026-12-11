@@ -11,7 +11,7 @@ export const siteConfig = {
   links: {
     twitter: 'https://twitter.com/gincoder',
     github: 'https://github.com/gincoder509-art/gincoder-vitrine',
-    portfolio: 'https://ecf-worspace.github.io/portfolio/',
+    portfolio: 'https://portfolio.gincoder.online/fr',
   },
   keywords: [
     'Création de site web Haïti',
