@@ -2,8 +2,8 @@
   "placeholderImages": [
     {
       "id": "gincoder-hero",
-      "description": "Person scanning a QR code for a business on a phone, with a modern website in the background.",
-      "imageUrl": "https://images.unsplash.com/photo-1605513524042-426bace35fc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cXIlMjBjb2RlJTIwYnVzaW5lc3N8ZW58MHx8fHwxNzcxMTc0NzUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Démo de site pour restaurant",
+      "imageUrl": "/assets/hero-resto.jpg",
       "imageHint": "qr code business"
     },
     {

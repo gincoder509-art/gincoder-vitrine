@@ -269,7 +269,7 @@ export default function Home() {
             priority
             data-ai-hint={heroImage.imageHint}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/75 to-black/55" />
         </div>
         <div className="relative z-10 flex flex-col items-center p-4 text-center text-white">
           <Image
