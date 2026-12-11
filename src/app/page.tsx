@@ -279,19 +279,25 @@ export default function Home() {
             height={96}
             className="mb-4 h-24 w-24"
           />
-          <h1 className="text-5xl font-bold tracking-tighter text-white drop-shadow-lg md:text-7xl">
-            Création de Site Web & QR Codes en Haïti
+          <h1 className="text-5xl font-bold tracking-tighter text-white drop-shadow-lg md:text-6xl">
+            Sites web pour les commerces du Cap-Haïtien
           </h1>
           <TypewriterHero />
           <p className="mt-2 max-w-2xl text-lg text-slate-200">
-            Attirez, engagez et fidélisez plus de clients grâce à une
-            stratégie digitale sur mesure, pensée pour le marché haïtien.
+            Votre site, votre menu ou votre catalogue, et votre QR code WhatsApp.
+            À partir de 5 000 HTG. En ligne en 7 jours après réception de vos
+            contenus.
           </p>
-          <Button size="lg" asChild className="mt-8">
-            <Link href="#cta">
-              Obtenir un Devis Gratuit <MoveRight className="ml-2 h-5 w-5" />
-            </Link>
-          </Button>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button size="lg" asChild>
+              <a href="https://portfolio.gincoder.online/fr" target="_blank" rel="noopener noreferrer">
+                Voir une démo <MoveRight className="ml-2 h-5 w-5" />
+              </a>
+            </Button>
+            <Button size="lg" variant="outline" asChild>
+              <Link href="#contact">Demander un devis</Link>
+            </Button>
+          </div>
         </div>
       </section>
 

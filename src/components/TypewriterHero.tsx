@@ -4,11 +4,10 @@ import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 
 const phrases = [
-  'Web Developer',
-  'Software Engineer',
-  'AI Developer',
-  'Full-Stack Developer',
-  'Freelance Developer',
+  'un menu pour votre restaurant',
+  'un catalogue pour votre boutique',
+  'une page pour votre école',
+  'un QR code sur vos tables',
 ];
 
 const TypewriterHero = () => {
@@ -45,26 +44,26 @@ const TypewriterHero = () => {
   return (
     <div
       className="mt-4 text-xl font-semibold md:text-2xl"
-      aria-label={`I am a ${joinedPhrases}`}
+      aria-label={joinedPhrases}
     >
       <div className="h-[2em] md:h-[1.5em]">
         <span
           className={cn(
-            'text-glow bg-gradient-to-r from-purple-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent'
+            'text-glow bg-gradient-to-r from-emerald-300 via-teal-300 to-cyan-300 bg-clip-text text-transparent'
           )}
         >
           {text}
         </span>
         <span
           className={cn(
-            'cursor-blink ml-1 inline-block h-[1.2em] w-[3px] translate-y-1 bg-cyan-400 text-glow'
+            'cursor-blink ml-1 inline-block h-[1.2em] w-[3px] translate-y-1 bg-emerald-300 text-glow'
           )}
         ></span>
       </div>
       <noscript>
         <p className="mt-4 max-w-3xl text-xl font-semibold text-primary md:text-2xl">
-          Web Developer, Software Engineer, AI Developer, Full-Stack Developer,
-          Freelance Developer.
+          Un menu pour votre restaurant, un catalogue pour votre boutique, une
+          page pour votre école.
         </p>
       </noscript>
     </div>
