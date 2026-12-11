@@ -285,7 +285,7 @@ export default function Home() {
           <TypewriterHero />
           <p className="mt-2 max-w-2xl text-lg text-slate-200">
             Votre site, votre menu ou votre catalogue, et votre QR code WhatsApp.
-            À partir de 5 000 HTG. En ligne en 7 jours après réception de vos
+            À partir de 18 000 HTG. En ligne en 7 jours après réception de vos
             contenus.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

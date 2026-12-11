@@ -6,12 +6,12 @@ import { CheckCircle, MapPin, Clock, MessageSquare, ArrowRight } from 'lucide-re
 export const metadata: Metadata = {
   title: 'Création de site web au Cap-Haïtien — Gincoder',
   description:
-    "Sites web pour restaurants, boutiques, écoles et cliniques du Cap-Haïtien et de Limonade. À partir de 5 000 HTG, en ligne en 7 jours. Démo gratuite, QR code et bouton WhatsApp inclus.",
+    "Sites web pour restaurants, boutiques, écoles et cliniques du Cap-Haïtien et de Limonade. À partir de 18 000 HTG, en ligne en 7 jours. Démo gratuite, QR code et bouton WhatsApp inclus.",
   alternates: { canonical: 'https://gincoder.online/cap-haitien' },
   openGraph: {
     title: 'Création de site web au Cap-Haïtien — Gincoder',
     description:
-      'Sites web pour les commerces du Cap-Haïtien et de Limonade. À partir de 5 000 HTG, livré en 7 jours.',
+      'Sites web pour les commerces du Cap-Haïtien et de Limonade. À partir de 18 000 HTG, livré en 7 jours.',
     url: 'https://gincoder.online/cap-haitien',
     type: 'website',
   },
@@ -50,7 +50,7 @@ export default function Page() {
             et votre nom, et votre commerce est en ligne en une semaine.
           </p>
           <div className="mt-6 flex flex-wrap gap-3 text-sm">
-            <span className="rounded-full border px-3 py-1">À partir de 5 000 HTG</span>
+            <span className="rounded-full border px-3 py-1">À partir de 18 000 HTG</span>
             <span className="rounded-full border px-3 py-1">En ligne en 7 jours</span>
             <span className="rounded-full border px-3 py-1">Paiement MonCash · NatCash</span>
           </div>

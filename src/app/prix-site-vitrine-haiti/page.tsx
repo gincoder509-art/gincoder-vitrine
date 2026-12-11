@@ -6,12 +6,12 @@ import { CheckCircle, Info, ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: "Prix d'un site vitrine en Haïti — Gincoder",
   description:
-    "Grille officielle : menu QR ou page simple à 5 000 HTG, site complet à 15 000 HTG, sur mesure à partir de 35 000 HTG. Ce qui est inclus, ce qui coûte en plus, et comment se passe le paiement.",
+    "Grille officielle : une page à 18 000 HTG, un site complet à 32 000 HTG, sur mesure à partir de 55 000 HTG. Ce qui est inclus, ce qui coûte en plus, et comment se passe le paiement.",
   alternates: { canonical: 'https://gincoder.online/prix-site-vitrine-haiti' },
   openGraph: {
     title: "Prix d'un site vitrine en Haïti — Gincoder",
     description:
-      'Grille officielle : 5 000 / 15 000 / 35 000 HTG. Ce qui est inclus et ce qui coûte en plus.',
+      'Grille officielle : 18 000 / 32 000 / 55 000 HTG. Ce qui est inclus et ce qui coûte en plus.',
     url: 'https://gincoder.online/prix-site-vitrine-haiti',
     type: 'website',
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const formules = [
   {
     nom: 'Essentiel',
-    prix: '5 000 HTG',
+    prix: '18 000 HTG',
     desc: 'Une page. Un lien. Un QR code.',
     items: [
       '1 page complète (menu, présentation ou catalogue)',
@@ -32,7 +32,7 @@ const formules = [
   },
   {
     nom: 'Pro',
-    prix: '15 000 HTG',
+    prix: '32 000 HTG',
     desc: 'Pour montrer vos produits et recevoir les commandes.',
     items: [
       'Jusqu’à 5 pages',
@@ -44,7 +44,7 @@ const formules = [
   },
   {
     nom: 'Sur mesure',
-    prix: '35 000 HTG et plus',
+    prix: '55 000 HTG et plus',
     desc: 'Catalogue, réservation, espace d’administration.',
     items: [
       'Catalogue produits ou système de réservation',

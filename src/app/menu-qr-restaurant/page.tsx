@@ -6,12 +6,12 @@ import { CheckCircle, QrCode, ShoppingBag, ArrowRight, AlertTriangle } from 'luc
 export const metadata: Metadata = {
   title: 'Menu QR pour restaurant en Haïti — Gincoder',
   description:
-    "Un menu numérique pour votre restaurant : le client scanne un QR code et voit vos plats, vos prix et un bouton pour commander sur WhatsApp. À partir de 5 000 HTG, livré en une semaine.",
+    "Un menu numérique pour votre restaurant : le client scanne un QR code et voit vos plats, vos prix et un bouton pour commander sur WhatsApp. À partir de 18 000 HTG, livré en une semaine.",
   alternates: { canonical: 'https://gincoder.online/menu-qr-restaurant' },
   openGraph: {
     title: 'Menu QR pour restaurant en Haïti — Gincoder',
     description:
-      'Menu numérique, QR code sur les tables, commande WhatsApp. À partir de 5 000 HTG.',
+      'Menu numérique, QR code sur les tables, commande WhatsApp. À partir de 18 000 HTG.',
     url: 'https://gincoder.online/menu-qr-restaurant',
     type: 'website',
   },
@@ -73,9 +73,9 @@ export default function Page() {
         <div className="container max-w-4xl">
           <h2 className="text-2xl font-bold sm:text-3xl">Ce que ça coûte</h2>
           <p className="mt-3 text-muted-foreground">
-            Un menu QR seul démarre à <strong>5 000 HTG</strong>. Si vous voulez aussi la
+            Un menu QR seul démarre à <strong>18 000 HTG</strong>. Si vous voulez aussi la
             présentation du restaurant, la galerie de plats et le formulaire de réservation,
-            c'est la formule Pro à <strong>15 000 HTG</strong>.
+            c'est la formule Pro à <strong>32 000 HTG</strong>.
           </p>
           <p className="mt-3 text-muted-foreground">
             Les modifications de prix et de plats sont simples à faire : je vous montre
