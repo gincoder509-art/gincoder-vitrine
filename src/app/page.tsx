@@ -165,7 +165,7 @@ const contactInfo = [
     content: (
       <Button asChild variant="outline" className="w-full">
         <a
-          href="https://ecf-worspace.github.io/vitrines/"
+          href="https://ecf-worspace.github.io/portfolio/"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -375,7 +375,7 @@ export default function Home() {
           <div className="mt-16 text-center">
             <Button asChild size="lg">
               <Link
-                href="https://ecf-worspace.github.io/vitrines/"
+                href="https://ecf-worspace.github.io/portfolio/"
                 target="_blank"
                 rel="noopener noreferrer"
               >

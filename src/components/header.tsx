@@ -18,7 +18,7 @@ const navLinks = [
   { href: '#offers', label: 'Services' },
   { href: '#demo', label: 'Fonctionnement' },
   {
-    href: 'https://ecf-worspace.github.io/vitrines/',
+    href: 'https://ecf-worspace.github.io/portfolio/',
     label: 'Portfolio',
     external: true,
   },
