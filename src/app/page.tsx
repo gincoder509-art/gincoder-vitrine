@@ -258,7 +258,7 @@ export default function Home() {
       {/* Hero Section */}
       <section
         id="hero"
-        className="relative flex h-dvh min-h-[700px] w-full flex-col items-center justify-center"
+        className="relative flex min-h-[760px] w-full flex-col items-center justify-center px-4 pb-20 pt-32"
       >
         <div className="absolute inset-0 z-0">
           <Image
