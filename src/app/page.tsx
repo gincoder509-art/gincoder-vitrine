@@ -294,8 +294,8 @@ export default function Home() {
                 Voir une démo <MoveRight className="ml-2 h-5 w-5" />
               </a>
             </Button>
-            <Button size="lg" variant="outline" asChild>
-              <Link href="#contact">Demander un devis</Link>
+            <Button size="lg" variant="outline" asChild className="border-white/50 bg-white/5 text-white hover:bg-white/15 hover:text-white">
+              <Link href="/#contact">Demander un devis</Link>
             </Button>
           </div>
         </div>
