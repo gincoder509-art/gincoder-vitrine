@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { WhatsAppLink } from '@/components/whatsapp-link';
 import { CheckCircle, Info, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -134,13 +135,14 @@ export default function Page() {
                   ))}
                 </ul>
                 <Button asChild className="mt-6 w-full" variant={i === 1 ? 'default' : 'outline'}>
-                  <a
+                  <WhatsAppLink
                     href={`https://wa.me/50944539500?text=${encodeURIComponent(
                       `Bonjour, je veux la formule ${f.nom} (${f.prix}). Mon commerce est a : `
                     )}`}
+                    offer={f.nom}
                   >
                     Demander un devis
-                  </a>
+                  </WhatsAppLink>
                 </Button>
               </div>
             ))}
