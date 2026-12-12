@@ -2,8 +2,24 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CheckCircle, QrCode, Store, WifiOff, ArrowRight, MessageSquare } from 'lucide-react';
+import {
+  CheckCircle,
+  QrCode,
+  Store,
+  WifiOff,
+  ArrowRight,
+  MessageSquare,
+  Laptop,
+  Package,
+  HelpCircle,
+} from 'lucide-react';
 import { siteConfig } from '@/config/site';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
 
 export const metadata: Metadata = {
   title: `Sit wèb pou komès nan Kap Ayisyen`,
@@ -76,6 +92,54 @@ const demos = [
   ['Legliz', 'https://ecf-worspace.github.io/vitrines/eglise/'],
 ];
 
+const sevis = [
+  {
+    ikòn: <Laptop className="h-7 w-7 text-primary" />,
+    tit: 'Sit pou komès ou',
+    tèks:
+      "Yon paj ki montre sa w ap vann, orè w ak foto w. Li ouvri vit sou yon telefòn, menm sou yon koneksyon fèb.",
+  },
+  {
+    ikòn: <QrCode className="h-7 w-7 text-primary" />,
+    tit: 'Kòd QR pèsonalize',
+    tèks:
+      'Yon kòd QR ak logo w, pare pou enprime. Kliyan an skane l epi li rive sou sit ou oswa dirèk sou WhatsApp ou.',
+  },
+  {
+    ikòn: <Package className="h-7 w-7 text-primary" />,
+    tit: 'Mwen pran tout bagay an chaj',
+    tèks:
+      "Foto, tèks, mise anliy, kòd QR a ak afich la. Ou pa bezwen enstale anyen, ou pa bezwen konprann anyen nan teknik.",
+  },
+];
+
+const kesyon = [
+  [
+    'Mwen gen yon paj Facebook deja. Poukisa yon sit ?',
+    "Yon paj Facebook se yon kote ou prete : se Facebook ki deside sa w wè ak ki moun ki wè l. Yon sit se lakay ou. Li parèt lè yon kliyan chèche non komès ou sou Google, epi li gen orè w, nimewo w ak foto w. De a bon ansanm.",
+  ],
+  [
+    'Konbyen tan sa pran ?',
+    "Sèt jou apre m resevwa foto w, tèks ou ak nimewo w. Dat la kòmanse lè m gen tout bagay, se pa lè w peye.",
+  ],
+  [
+    'Kòd QR a gen yon dat ekspirasyon ?',
+    "Non. Kòd QR a pèmanan e li pa gen frè chak mwa. Li mache toutotan sit la anliy. Men li estatik : si w chanje adrès sit la, fò w enprime yon lòt. Mwen di w sa davans pito m vann ou yon bagay ki pa vre.",
+  ],
+  [
+    'Mwen ka modifye sit la toudwa ?',
+    "Pou pake Pro ak Sou mezi, wi : mwen ka mete yon espas administrasyon epi m montre w kijan. Pou pake Esansyèl, ou voye chanjman yo ban mwen sou WhatsApp epi m fè yo.",
+  ],
+  [
+    'Eske sa bon pou yon ti biznis ?',
+    'Sa depann de sa biznis la rantre. Yon restoran ki gen kliyan chak jou, yon klinik prive, yon lekòl ki gen 200 elèv — wi. Yon ti vant dan lari ki vann de bagay pa jou — petèt se pa moman an.',
+  ],
+  [
+    'Ki moun ki gen non domèn nan ?',
+    "Ou. Domèn nan achte nan non w, se pa nan non mwen. Li koute anviwon 10 a 15 dola pa ane. Konsa, si yon jou ou vle chanje founisè, ou pote l ale avè w.",
+  ],
+];
+
 export default function HomeKreyol() {
   return (
     <main lang="ht" className="flex flex-col">
@@ -146,8 +210,25 @@ export default function HomeKreyol() {
         </div>
       </section>
 
+      {/* SEVIS */}
+      <section className="bg-muted/30 py-20">
+        <div className="container max-w-4xl">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Sa m fè</h2>
+          <p className="mt-3 text-muted-foreground">Twa bagay, klè. San jagon.</p>
+          <div className="mt-8 grid gap-5 sm:grid-cols-3">
+            {sevis.map((s) => (
+              <div key={s.tit} className="rounded-xl border bg-background p-6">
+                <div className="mb-3">{s.ikòn}</div>
+                <h3 className="font-semibold">{s.tit}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{s.tèks}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* PRIX */}
-      <section id="prix" className="bg-muted/30 py-20">
+      <section id="prix" className="py-20">
         <div className="container max-w-5xl">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Konbyen sa koute</h2>
           <p className="mt-3 text-muted-foreground">
@@ -235,13 +316,28 @@ export default function HomeKreyol() {
         </div>
       </section>
 
+      {/* KESYON */}
+      <section className="py-20">
+        <div className="container max-w-3xl">
+          <h2 className="flex items-center gap-2 text-3xl font-bold tracking-tighter sm:text-4xl">
+            <HelpCircle className="h-7 w-7 text-primary" /> Kesyon moun poze m
+          </h2>
+          <Accordion type="single" collapsible className="mt-8 w-full">
+            {kesyon.map(([q, a], i) => (
+              <AccordionItem key={q} value={`k-${i}`}>
+                <AccordionTrigger className="text-left">{q}</AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">{a}</AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </div>
+      </section>
+
       {/* KONTAK */}
-      <section id="kontak" className="py-20">
+      <section id="kontak" className="bg-muted/30 py-20">
         <div className="container max-w-3xl text-center">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Pale avè m</h2>
-          <p className="mt-3 text-muted-foreground">
-            Mwen reponn sou WhatsApp nan jounen an.
-          </p>
+          <p className="mt-3 text-muted-foreground">Mwen reponn sou WhatsApp nan jounen an.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Button size="lg" asChild>
               <a href={WA('Bonjou, mwen ta renmen pale de yon sit pou komès mwen.')}>
@@ -264,7 +360,10 @@ export default function HomeKreyol() {
         <div className="container max-w-3xl text-center text-sm text-muted-foreground">
           <span className="inline-flex items-center gap-2">
             <Store className="h-4 w-4" />
-            Ou pi alèz an franse ? <Link className="underline" href="/">Gade vèsyon fransè a</Link>
+            Ou pi alèz an franse ?{' '}
+            <Link className="underline" href="/">
+              Gade vèsyon fransè a
+            </Link>
           </span>
           <p className="mt-3 flex items-center justify-center gap-2">
             <WifiOff className="h-4 w-4" /> Sit la lejè : li ouvri vit menm sou yon koneksyon fèb.
