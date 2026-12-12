@@ -9,6 +9,7 @@ import { siteConfig } from '@/config/site';
 import { Organization, WebSite } from 'schema-dts';
 import { JsonLd } from '@/components/json-ld';
 import { Analytics } from '@/components/analytics';
+import { Tracker } from '@/components/tracker';
 import { Suspense } from 'react';
 
 const ptSans = PT_Sans({
@@ -125,6 +126,7 @@ export default function RootLayout({
         <Toaster />
         <Suspense fallback={null}>
           <Analytics />
+          <Tracker site="gincoder" />
         </Suspense>
       </body>
     </html>
