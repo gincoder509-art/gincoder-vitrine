@@ -24,6 +24,7 @@ import { siteConfig } from '@/config/site';
 import { WebPage, Service, BreadcrumbList, FAQPage } from 'schema-dts';
 import { JsonLd } from '@/components/json-ld';
 import TypewriterHero from '@/components/TypewriterHero';
+import { Reviews } from '@/components/reviews';
 
 export const metadata: Metadata = {
   title: `Création Site Web & QR Code Haïti | ${siteConfig.name}`,
@@ -447,6 +448,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Reviews />
 
       {/* FAQ Section */}
       <section id="faq" className="bg-muted/50 py-24 sm:py-32">
