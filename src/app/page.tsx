@@ -44,7 +44,7 @@ const offers = [
     icon: <Laptop className="h-8 w-8 text-primary" />,
     title: 'Site Web Vitrine sur Mesure',
     description:
-      'Une page qui présente votre commerce : ce que vous vendez, vos horaires, vos photos. Elle s'ouvre vite sur un téléphone, même en 3G.',
+      "Une page qui présente votre commerce : ce que vous vendez, vos horaires, vos photos. Elle s'ouvre vite sur un téléphone, même en 3G.",
   },
   {
     icon: <QrCode className="h-8 w-8 text-primary" />,
@@ -56,7 +56,7 @@ const offers = [
     icon: <Package className="h-8 w-8 text-primary" />,
     title: "Stratégie d'Intégration Complète",
     description:
-      'Je m'occupe de tout : les photos, les textes, la mise en ligne, le QR et l'affiche. Vous n'avez rien à installer, rien à comprendre.',
+      "Je m'occupe de tout : les photos, les textes, la mise en ligne, le QR et l'affiche. Vous n'avez rien à installer, rien à comprendre.",
   },
 ];
 
