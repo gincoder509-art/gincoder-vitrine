@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import { LanguageSwitcher } from '@/components/language-switcher';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Menu } from 'lucide-react';
@@ -58,6 +59,7 @@ export function Header() {
         </nav>
 
         <div className="ml-auto flex items-center gap-4">
+          <LanguageSwitcher />
           <Button asChild className="hidden sm:flex">
             <Link href="/#cta">Commander</Link>
           </Button>

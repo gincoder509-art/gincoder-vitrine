@@ -44,19 +44,19 @@ const offers = [
     icon: <Laptop className="h-8 w-8 text-primary" />,
     title: 'Site Web Vitrine sur Mesure',
     description:
-      'Un site web professionnel, rapide et responsive, optimisé pour le référencement (SEO) afin de garantir une visibilité maximale sur Google. Présentez votre activité de manière claire et attractive.',
+      'Une page qui présente votre commerce : ce que vous vendez, vos horaires, vos photos. Elle s'ouvre vite sur un téléphone, même en 3G.',
   },
   {
     icon: <QrCode className="h-8 w-8 text-primary" />,
-    title: 'QR Code Personnalisé et Dynamique',
+    title: 'QR Code Personnalisé',
     description:
-      "Un QR code au design soigné intégrant votre logo. Il redirige instantanément vers votre site, votre contact WhatsApp ou toute autre destination, facilitant la connexion avec vos clients.",
+      "Un QR code avec votre logo, prêt à imprimer. Le client le scanne et arrive sur votre site ou directement sur votre WhatsApp.",
   },
   {
     icon: <Package className="h-8 w-8 text-primary" />,
     title: "Stratégie d'Intégration Complète",
     description:
-      'Utilisez votre QR code sur tous vos supports de communication : cartes de visite, affiches, emballages, véhicules. Nous vous conseillons pour maximiser son impact.',
+      'Je m'occupe de tout : les photos, les textes, la mise en ligne, le QR et l'affiche. Vous n'avez rien à installer, rien à comprendre.',
   },
 ];
 
@@ -316,19 +316,16 @@ export default function Home() {
                 simplement qu'on vous oublie quand on a besoin de vous.
               </p>
               <p className="mt-4 text-lg text-muted-foreground">
-                Notre philosophie repose sur une synergie puissante : l'alliance
-                d'un{' '}
+                Un client vous cherche sur son téléphone, il vous trouve, il vous
+                écrit. C'est tout ce que ça fait. Un{' '}
                 <strong className="font-semibold text-foreground">
-                  site web vitrine ultra-performant
-                </strong>
-                , optimisé pour le référencement local (SEO), et d'un{' '}
+                  site qui s'ouvre vite
+                </strong>{' '}
+                et un{' '}
                 <strong className="font-semibold text-foreground">
-                  QR code personnalisé
+                  QR code imprimé sur votre table ou votre vitrine
                 </strong>
-                . Cet écosystème transforme chaque interaction client en une
-                opportunité de conversion. Nous ne vous livrons pas un simple
-                produit, mais une machine marketing conçue pour attirer et
-                captiver.
+                , pour que le client n'ait pas à taper votre numéro.
               </p>
             </div>
             <div className="overflow-hidden rounded-lg shadow-xl">
@@ -353,9 +350,7 @@ export default function Home() {
               Nos Solutions Clé-en-Main
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Chaque pack est pensé pour maximiser votre retour sur
-              investissement et vous fournir des outils concrets pour votre
-              croissance.
+              Trois choses concrètes. Pas de jargon.
             </p>
           </div>
           <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
@@ -406,7 +401,7 @@ export default function Home() {
           </div>
           <div>
             <h2 className="text-4xl font-bold tracking-tighter text-foreground sm:text-5xl">
-              Un Parcours Client Sans Couture
+              Comment ça marche
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
               La technologie est un pont, pas une barrière. Nous avons obsédé
