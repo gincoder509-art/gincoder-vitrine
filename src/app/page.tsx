@@ -307,15 +307,13 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-x-16 gap-y-10 lg:grid-cols-2">
             <div>
               <h2 className="text-4xl font-bold tracking-tighter text-foreground sm:text-5xl">
-                Votre Avantage Concurrentiel sur le Marché Haïtien
+                Ce que ça change pour votre commerce
               </h2>
               <p className="mt-6 text-lg text-muted-foreground">
-                Dans un écosystème numérique où chaque clic compte, se
-                démarquer n'est plus une option, mais une nécessité. Gincoder
-                Multi-Service n'est pas juste une agence web ; nous sommes des
-                architectes de votre succès en ligne. Nous bâtissons des
-                fondations digitales solides pour les PME, artisans et
-                entrepreneurs ambitieux en Haïti.
+                Aujourd'hui, un client qui cherche un restaurant ou une boutique
+                passe par son téléphone. S'il ne vous trouve pas, il trouve
+                quelqu'un d'autre. Un site ne vous rend pas célèbre : il évite
+                simplement qu'on vous oublie quand on a besoin de vous.
               </p>
               <p className="mt-4 text-lg text-muted-foreground">
                 Notre philosophie repose sur une synergie puissante : l'alliance
@@ -431,6 +429,26 @@ export default function Home() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Liens vers les pages metier */}
+      <section className="py-16 bg-muted/30">
+        <div className="container">
+          <div className="grid gap-4 md:grid-cols-3">
+            <Link href="/cap-haitien" className="rounded-xl border p-5 hover:border-primary transition-colors">
+              <div className="font-semibold">Création de site web au Cap-Haïtien</div>
+              <p className="mt-1 text-sm text-muted-foreground">Zone, délais, prix et démos pour les commerces du Nord.</p>
+            </Link>
+            <Link href="/menu-qr-restaurant" className="rounded-xl border p-5 hover:border-primary transition-colors">
+              <div className="font-semibold">Menu QR pour restaurant</div>
+              <p className="mt-1 text-sm text-muted-foreground">Le client scanne, voit vos plats, commande sur WhatsApp.</p>
+            </Link>
+            <Link href="/prix-site-vitrine-haiti" className="rounded-xl border p-5 hover:border-primary transition-colors">
+              <div className="font-semibold">Prix d'un site vitrine en Haïti</div>
+              <p className="mt-1 text-sm text-muted-foreground">La grille complète, sans surprise et sans frais cachés.</p>
+            </Link>
           </div>
         </div>
       </section>
