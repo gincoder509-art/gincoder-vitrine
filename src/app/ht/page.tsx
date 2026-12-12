@@ -6,7 +6,7 @@ import { CheckCircle, QrCode, Store, WifiOff, ArrowRight, MessageSquare } from '
 import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: `Sit wèb pou komès nan Kap Ayisyen | ${siteConfig.name}`,
+  title: `Sit wèb pou komès nan Kap Ayisyen`,
   description:
     "Sit entènèt pou restoran, boutik, lekòl ak klinik nan Limonad ak Kap Ayisyen. Kòmanse nan 18 000 HTG, anliy nan yon semèn. Kòd QR ak bouton WhatsApp ladan l.",
   alternates: {
