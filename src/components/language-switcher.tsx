@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 
 const LOCALES = [
   { code: 'fr', label: 'FR', href: '/' },
+  { code: 'en', label: 'EN', href: '/en' },
   { code: 'ht', label: 'HT', href: '/ht' },
 ] as const;
 
@@ -14,7 +15,11 @@ const LOCALES = [
  */
 export function LanguageSwitcher() {
   const pathname = usePathname() || '/';
-  const isHt = pathname === '/ht' || pathname.startsWith('/ht/');
+  const current = pathname.startsWith('/ht')
+    ? 'ht'
+    : pathname.startsWith('/en')
+    ? 'en'
+    : 'fr';
 
   return (
     <div
@@ -22,7 +27,7 @@ export function LanguageSwitcher() {
       aria-label="Langue"
     >
       {LOCALES.map((l) => {
-        const active = l.code === 'ht' ? isHt : !isHt;
+        const active = l.code === current;
         return (
           <Link
             key={l.code}

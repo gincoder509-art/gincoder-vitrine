@@ -363,6 +363,9 @@ export default function HomeKreyol() {
             Ou pi alèz an franse ?{' '}
             <Link className="underline" href="/">
               Gade vèsyon fransè a
+            </Link>{' · '}
+            <Link className="underline" href="/en">
+              English
             </Link>
           </span>
           <p className="mt-3 flex items-center justify-center gap-2">
